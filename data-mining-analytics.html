@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Data Mining & OLAP Cube Analytics - Project Details</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* Darker, higher-contrast dot background on soft light-blue tint */
+    .bg-dots-blue {
+      background-image: radial-gradient(#94a3b8 1.5px, transparent 1.5px);
+      background-size: 20px 20px;
+    }
+  </style>
+</head>
+<!-- Light Blue Tinted Background with darker dots -->
+<body class="bg-sky-50/80 text-slate-900 bg-dots-blue min-h-screen py-12 px-6">
+
+  <!-- Main Container: High-visibility white card -->
+  <main class="max-w-3xl mx-auto space-y-8 bg-white/90 backdrop-blur-md p-8 sm:p-10 rounded-2xl border border-sky-200/80 shadow-md">
+
+    <!-- 1. Breadcrumbs (Increased text size & contrast) -->
+    <nav class="text-sm text-slate-600 flex items-center gap-1.5 font-medium">
+      <a href="index.html" class="hover:text-teal-700 hover:underline transition">Home</a>
+      <span class="text-slate-400">&rsaquo;</span>
+      <a href="index.html#projects" class="hover:text-teal-700 hover:underline transition">Projects</a>
+      <span class="text-slate-400">&rsaquo;</span>
+      <span class="text-slate-900 font-semibold">Data Mining & OLAP</span>
+    </nav>
+
+    <!-- 2. Header Section (Bolder & Larger) -->
+    <header class="space-y-2">
+      <span class="text-xs font-extrabold text-teal-700 tracking-wider uppercase">DATA MINING / EDA & OLAP CUBE ENGINE</span>
+      <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-900">Data Mining & OLAP Cube Analytics</h1>
+      <p class="text-slate-700 text-base font-medium">Statistical EDA, PCA feature scaling analysis, correlation modeling, and OLAP data cubes</p>
+    </header>
+
+    <!-- 3. View Code Button (Easier to see & click) -->
+    <div>
+      <a href="https://github.com/tatsw10/Wine-Data" target="_blank" rel="noopener noreferrer" 
+         class="inline-flex items-center gap-2 border-2 border-teal-600 text-teal-800 bg-teal-50 hover:bg-teal-100 font-bold text-sm px-4 py-2 rounded-lg shadow-sm transition">
+        View code
+        <svg class="w-4 h-3.5 text-teal-800" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+      </a>
+    </div>
+
+    <!-- 4. Highlight Callout Box (Stronger contrast & padding) -->
+    <div class="bg-sky-100/90 border-2 border-sky-300 rounded-xl p-5 text-sm sm:text-base text-slate-800 font-medium leading-relaxed shadow-sm">
+      Executed exploratory data analysis (EDA), statistical summary modeling, Pearson correlation analysis, and Principal Component Analysis (PCA) on multi-dimensional datasets. Built a structured OLAP Data Cube model for aggregate slicing and drill-down analysis using Python and SQLite.
+    </div>
+
+    <!-- 5. Project Narrative (Larger text & dark body color) -->
+    <section class="space-y-4 text-base text-slate-800 leading-relaxed font-normal">
+      <p>
+        This project investigates statistical methods for data cleaning, feature engineering, and high-dimensional visualization. Tasks included processing missing values, performing ordinal encoding, and isolating high-correlation feature pairs across clinical, biometric, and economic datasets.
+      </p>
+      <p>
+        Additionally, the project demonstrates the impact of feature standardization on Principal Component Analysis (PCA), proving how unscaled features distort component projection. The project concludes with constructing a multi-dimensional OLAP Data Cube using Cubes and Pandas to perform slicing, dicing, and drill-down aggregations.
+      </p>
+    </section>
+
+    <!-- 6. Tech Stack Section (High Visibility Headers & Bullets) -->
+    <section class="pt-4 space-y-5 border-t border-slate-200">
+      <h2 class="text-xl font-bold text-slate-900">Tech stack</h2>
+      
+      <div class="space-y-5 text-sm sm:text-base text-slate-800">
+        <!-- Statistical EDA & Preprocessing -->
+        <div>
+          <h3 class="font-bold text-slate-900 text-base mb-1.5">Exploratory Data Analysis & Preprocessing</h3>
+          <ul class="list-disc list-inside space-y-1.5 text-slate-700">
+            <li><strong class="text-slate-900">Data Cleaning & Imputation:</strong> Handled missing values using mean imputation (<code class="bg-slate-200 text-slate-900 px-1.5 py-0.5 rounded font-mono text-xs font-semibold">SimpleImputer</code>) and mapped categorical variables via <code class="bg-slate-200 text-slate-900 px-1.5 py-0.5 rounded font-mono text-xs font-semibold">OrdinalEncoder</code></li>
+            <li><strong class="text-slate-900">Statistical Summaries:</strong> Evaluated univariate (variance, standard deviation) and multivariate metrics (covariance matrices, Pearson correlation coefficients)</li>
+          </ul>
+        </div>
+
+        <!-- Dimensionality Reduction -->
+        <div>
+          <h3 class="font-bold text-slate-900 text-base mb-1.5">Dimensionality Reduction (PCA)</h3>
+          <ul class="list-disc list-inside space-y-1.5 text-slate-700">
+            <li><strong class="text-slate-900">StandardScaler vs. Unscaled PCA:</strong> Demonstrated how unscaled high-variance features skew 2D PCA projections, and how Z-score standardization enables distinct cluster separation across target wine classes</li>
+          </ul>
+        </div>
+
+        <!-- OLAP Data Cube Engine -->
+        <div>
+          <h3 class="font-bold text-slate-900 text-base mb-1.5">OLAP Data Cube Modeling</h3>
+          <ul class="list-disc list-inside space-y-1.5 text-slate-700">
+            <li><strong class="text-slate-900">Cubes & SQLAlchemy:</strong> Created JSON-defined data cube models backed by SQLite databases with measure aggregates (<code class="bg-slate-200 text-slate-900 px-1.5 py-0.5 rounded font-mono text-xs font-semibold">sum</code>, <code class="bg-slate-200 text-slate-900 px-1.5 py-0.5 rounded font-mono text-xs font-semibold">avg</code>, <code class="bg-slate-200 text-slate-900 px-1.5 py-0.5 rounded font-mono text-xs font-semibold">min</code>, <code class="bg-slate-200 text-slate-900 px-1.5 py-0.5 rounded font-mono text-xs font-semibold">max</code>)</li>
+            <li><strong class="text-slate-900">OLAP Operations:</strong> Executed drill-downs by region/shopper activity and age-range slicing operations (<code class="bg-slate-200 text-slate-900 px-1.5 py-0.5 rounded font-mono text-xs font-semibold">40 &lt;= Age &lt;= 50</code>)</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Screenshot Container -->
+    <section class="pt-4">
+      <div class="rounded-xl overflow-hidden border-2 border-slate-300 shadow-md bg-slate-900">
+        <img src="data-mining.png" alt="PCA Scaled Projection Plot" class="w-full h-auto object-cover">
+      </div>
+    </section>
+
+  </main>
+
+</body>
+</html>

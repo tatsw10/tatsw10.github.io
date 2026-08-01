@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flappy Bird URP - Project Details</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* Darker, higher-contrast dot background on soft light-blue tint */
+    .bg-dots-blue {
+      background-image: radial-gradient(#94a3b8 1.5px, transparent 1.5px);
+      background-size: 20px 20px;
+    }
+  </style>
+</head>
+<!-- Light Blue Tinted Background with darker dots -->
+<body class="bg-sky-50/80 text-slate-900 bg-dots-blue min-h-screen py-12 px-6">
+
+  <!-- Main Container: High-visibility white card -->
+  <main class="max-w-3xl mx-auto space-y-8 bg-white/90 backdrop-blur-md p-8 sm:p-10 rounded-2xl border border-sky-200/80 shadow-md">
+
+    <!-- 1. Breadcrumb (Increased text size & contrast) -->
+    <nav class="text-sm text-slate-600 flex items-center gap-1.5 font-medium">
+      <a href="index.html" class="hover:text-teal-700 hover:underline transition">Home</a>
+      <span class="text-slate-400">&rsaquo;</span>
+      <a href="index.html#projects" class="hover:text-teal-700 hover:underline transition">Projects</a>
+      <span class="text-slate-400">&rsaquo;</span>
+      <span class="text-slate-900 font-semibold">Flappy Bird URP</span>
+    </nav>
+
+    <!-- 2. Header Area (Bolder & Larger) -->
+    <header class="space-y-2">
+      <span class="text-xs font-extrabold text-teal-700 tracking-wider uppercase">UNITY 2D / SHADERS</span>
+      <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-900">Flappy Bird URP Remake</h1>
+      <p class="text-slate-700 text-base font-medium">A custom lit arcade game featuring HLSL 2D shaders</p>
+    </header>
+
+    <!-- 3. View Code Button (Easier to see & click) -->
+    <div>
+      <a href="https://github.com/tatsw10/Flappy-Cherry/tree/main" target="_blank" rel="noopener noreferrer" 
+         class="inline-flex items-center gap-2 border-2 border-teal-600 text-teal-800 bg-teal-50 hover:bg-teal-100 font-bold text-sm px-4 py-2 rounded-lg shadow-sm transition">
+        View code
+        <svg class="w-4 h-3.5 text-teal-800" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+      </a>
+    </div>
+
+    <!-- 4. Highlighted Callout Container (Stronger contrast & padding) -->
+    <div class="bg-sky-100/90 border-2 border-sky-300 rounded-xl p-5 text-sm sm:text-base text-slate-800 font-medium leading-relaxed shadow-sm">
+      A 2D Flappy Bird remake built in Unity featuring a custom URP Sprite-Lit shader pipeline with normal mapping, multi-pass rendering, and real-time 2D shape lighting.
+    </div>
+
+    <!-- 5. Main Description Paragraphs (Larger text & dark body color) -->
+    <section class="space-y-4 text-base text-slate-800 leading-relaxed font-normal">
+      <p>
+        Flappy Bird URP is an enhanced arcade remake built in Unity 2D to explore dynamic graphics programming and custom shader development within the Universal Render Pipeline.
+      </p>
+      <p>
+        In addition to standard player physics, obstacle spawning, and game loop logic, the visual system replaces traditional unlit 2D sprites with a custom HLSL shader. This allows the player, pipes, and background elements to react dynamically to 2D light sources and custom normal map depth.
+      </p>
+    </section>
+
+    <!-- 6. Tech Stack Section (High Visibility Headers & Bullets) -->
+    <section class="pt-4 space-y-5 border-t border-slate-200">
+      <h2 class="text-xl font-bold text-slate-900">Tech stack</h2>
+      
+      <div class="space-y-5 text-sm sm:text-base text-slate-800">
+        <!-- Game Logic / Engine -->
+        <div>
+          <h3 class="font-bold text-slate-900 text-base mb-1.5">Gameplay Systems</h3>
+          <ul class="list-disc list-inside space-y-1.5 text-slate-700">
+            <li><strong class="text-slate-900">Unity 2D Engine</strong> with C# scripting for physics and game loop</li>
+            <li><strong class="text-slate-900">Procedural Spawner</strong> with variable pipe gaps and object pooling</li>
+          </ul>
+        </div>
+
+        <!-- Shader / Graphics -->
+        <div>
+          <h3 class="font-bold text-slate-900 text-base mb-1.5">Shaders & Graphics</h3>
+          <ul class="list-disc list-inside space-y-1.5 text-slate-700">
+            <li><strong class="text-slate-900">HLSL & ShaderLab</strong> for custom 2D Lit multi-pass rendering</li>
+            <li><strong class="text-slate-900">Tangent-Space Normal Mapping</strong> for realistic dynamic depth</li>
+            <li><strong class="text-slate-900">Universal Render Pipeline (URP 2D)</strong> supporting up to 4 concurrent Shape Light types</li>
+          </ul>
+        </div>
+
+        <!-- Compatibility -->
+        <div>
+          <h3 class="font-bold text-slate-900 text-base mb-1.5">Integration</h3>
+          <ul class="list-disc list-inside space-y-1.5 text-slate-700">
+            <li><strong class="text-slate-900">SpriteRenderer Fallbacks</strong> supporting legacy tint, flip, and alpha properties</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Screenshot Container -->
+    <section class="pt-4">
+      <div class="rounded-xl overflow-hidden border-2 border-slate-300 shadow-md bg-slate-900">
+        <img src="flappy-bird.png" alt="Shader Diagram / Game Preview" class="w-full h-auto object-cover">
+      </div>
+    </section> >
+
+  </main>
+
+</body>
+</html>

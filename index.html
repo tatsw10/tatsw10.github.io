@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Developer Portfolio - Tatiana Sousa</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* Darker, higher-contrast dot background on soft light-blue tint */
+    .bg-dots-blue {
+      background-image: radial-gradient(#94a3b8 1.5px, transparent 1.5px);
+      background-size: 20px 20px;
+    }
+  </style>
+</head>
+<body class="bg-sky-50/80 text-slate-900 bg-dots-blue min-h-screen">
+
+  <!-- Navbar -->
+  <nav class="flex justify-between items-center px-8 py-6 max-w-6xl mx-auto text-sm sm:text-base font-semibold">
+    <div class="font-extrabold text-xl text-slate-900">Tatiana Sousa</div>
+    <div class="space-x-6">
+      <a href="#about" class="hover:text-teal-700 transition">About me</a>
+      <a href="#projects" class="hover:text-teal-700 transition">Projects</a>
+      <a href="#contact" class="hover:text-teal-700 transition">Contact</a>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="h-[75vh] flex flex-col justify-center items-center text-center px-4">
+    <h1 class="text-5xl md:text-6xl font-mono font-extrabold tracking-tight text-slate-900 mb-3">
+      Tatiana Sousa<span class="animate-pulse text-teal-600">_</span>
+    </h1>
+    <p class="text-slate-700 font-bold text-lg sm:text-xl">Data Science Student</p>
+    
+    <!-- Social Icons -->
+    <div class="flex gap-4 mt-5 text-slate-700">
+      <a href="https://www.linkedin.com/in/tatiana-sousa-37070420a/" target="_blank" rel="noopener noreferrer" class="hover:text-teal-700 transition p-2 bg-white/80 rounded-full border border-sky-200 shadow-sm" aria-label="LinkedIn Profile">
+        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+      </a>
+    </div>
+  </section>
+
+  <!-- About Section (Enlarged Text & High Visibility Card) -->
+  <section id="about" class="max-w-4xl mx-auto px-6 py-12">
+    <div class="bg-white/90 backdrop-blur-md rounded-2xl border border-sky-200/80 p-8 sm:p-10 shadow-md">
+      <h2 class="text-4xl font-extrabold text-center mb-8 text-slate-900">About me</h2>
+      <div class="flex flex-col md:flex-row items-center gap-8">
+        <!-- Profile Picture -->
+        <div class="w-44 h-40 rounded-full overflow-hidden border-4 border-teal-500 flex-shrink-0 shadow-lg">
+          <img src="pic1.jpeg" alt="Headshot" class="w-full h-full object-cover">
+        </div>
+        <!-- Paragraphs with Emojis (Enlarged Text) -->
+        <div class="space-y-4 text-slate-800 text-base sm:text-lg font-medium leading-relaxed">
+          <p><span class="mr-2.5 text-xl">👋</span>Hi, I'm Tatiana, a <strong class="text-slate-900 font-extrabold">Data Science master's</strong> student with a background in Computer Engineering.</p>
+          <p><span class="mr-2.5 text-xl">💻</span>I enjoy working with data, machine learning, and software development, and I'm always looking for opportunities to learn new tools and improve my skills.</p>
+          <p><span class="mr-2.5 text-xl">🚀</span>This portfolio showcases some of the projects I've built throughout my academic journey and personal learning.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Projects Section -->
+  <section id="projects" class="max-w-7xl mx-auto px-6 py-12">
+    <h2 class="text-4xl font-extrabold text-center mb-10 text-slate-900">Featured Projects</h2>
+    
+    <!-- Horizontal Scrolling Container -->
+    <div class="flex gap-6 overflow-x-auto pb-6 pt-2 snap-x snap-mandatory scroll-smooth scrollbar-thin scrollbar-thumb-slate-400">
+      
+      <!-- ================= CARD 1 ================= -->
+      <div class="flex-none w-72 sm:w-80 bg-white/95 rounded-2xl border border-sky-200 p-4 flex flex-col justify-between shadow-md hover:shadow-xl transition-all duration-300 snap-start">
+        <div>
+          <div class="h-36 bg-slate-900 rounded-xl mb-3 overflow-hidden">
+            <img src="spotify.png" alt="Spotify SQL vs NoSQL Benchmark" class="w-full h-full object-cover">
+          </div>
+          <span class="text-[10px] font-extrabold text-teal-700 tracking-wider uppercase block mb-1">DATABASE ENGINEERING / ETL</span>
+          <div class="flex justify-between items-start mb-1.5">
+            <h3 class="text-base font-bold text-slate-900 leading-snug">Spotify Top Tracks: SQL vs NoSQL</h3>
+            <a href="https://github.com/tatsw10/Popularity-of-Spotify-Top-Tracks-by-Genre/tree/main" target="_blank" rel="noopener noreferrer" class="text-teal-600 hover:text-teal-800 border border-teal-200 rounded p-1 ml-1 flex-shrink-0 bg-teal-50">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+            </a>
+          </div>
+          <div class="flex gap-1 mb-2.5 flex-wrap">
+            <span class="bg-blue-100 text-blue-900 text-[9px] font-bold px-2 py-0.5 rounded">PYTHON</span>
+            <span class="bg-slate-200 text-slate-900 text-[9px] font-bold px-2 py-0.5 rounded">SQLITE</span>
+            <span class="bg-emerald-100 text-emerald-900 text-[9px] font-bold px-2 py-0.5 rounded">MONGODB</span>
+            <span class="bg-amber-100 text-amber-900 text-[9px] font-bold px-2 py-0.5 rounded">PANDAS</span>
+          </div>
+          <p class="text-slate-700 text-xs leading-relaxed font-normal">
+             A database engineering project that processes Spotify track data, cleans JSON/CSV datasets, builds relational & document-store schemas, and benchmarks indexing query performance.
+          </p>
+        </div>
+        <a href="spotify-database.html" class="mt-4 inline-block border-2 border-teal-600 text-teal-800 bg-teal-50 hover:bg-teal-100 text-xs font-bold py-1.5 px-3 rounded-lg w-fit transition text-center">
+          Read more
+        </a>
+      </div>
+
+      <!-- ================= CARD 2 ================= -->
+      <div class="flex-none w-72 sm:w-80 bg-white/95 rounded-2xl border border-sky-200 p-4 flex flex-col justify-between shadow-md hover:shadow-xl transition-all duration-300 snap-start">
+        <div>
+          <div class="h-36 bg-slate-900 rounded-xl mb-3 overflow-hidden">
+            <img src="whistle.jpeg" alt="Audio Song Identifier" class="w-full h-full object-cover">
+          </div>
+          <span class="text-[10px] font-extrabold text-teal-700 tracking-wider uppercase block mb-1">MACHINE LEARNING / AUDIO</span>
+          <div class="flex justify-between items-start mb-1.5">
+            <h3 class="text-base font-bold text-slate-900 leading-snug">Hum & Whistle Audio Classifier</h3>
+            <a href="https://github.com/tatsw10/Humming-and-Whistling-project" target="_blank" rel="noopener noreferrer" class="text-teal-600 hover:text-teal-800 border border-teal-200 rounded p-1 ml-1 flex-shrink-0 bg-teal-50">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+            </a>
+          </div>
+          <div class="flex gap-1 mb-2.5 flex-wrap">
+            <span class="bg-emerald-100 text-emerald-900 text-[9px] font-bold px-2 py-0.5 rounded">PYTHON</span>
+            <span class="bg-sky-100 text-sky-900 text-[9px] font-bold px-2 py-0.5 rounded">LIBROSA</span>
+            <span class="bg-teal-100 text-teal-900 text-[9px] font-bold px-2 py-0.5 rounded">SCIKIT-LEARN</span>
+            <span class="bg-purple-100 text-purple-900 text-[9px] font-bold px-2 py-0.5 rounded">SVM</span>
+          </div>
+          <p class="text-slate-700 text-xs leading-relaxed font-normal">
+            A multi-class audio classification pipeline designed to identify song titles from hummed and whistled audio clips using digital signal processing and Support Vector Machines.
+          </p>
+        </div>
+        <a href="audio-classifier.html" class="mt-4 inline-block border-2 border-teal-600 text-teal-800 bg-teal-50 hover:bg-teal-100 text-xs font-bold py-1.5 px-3 rounded-lg w-fit transition text-center">
+          Read more
+        </a>
+      </div>
+
+      <!-- ================= CARD 3 ================= -->
+      <div class="flex-none w-72 sm:w-80 bg-white/95 rounded-2xl border border-sky-200 p-4 flex flex-col justify-between shadow-md hover:shadow-xl transition-all duration-300 snap-start">
+        <div>
+          <div class="h-36 bg-slate-900 rounded-xl mb-3 overflow-hidden">
+            <img src="graph.png" alt="Anime Ontology Knowledge Graph" class="w-full h-full object-cover">
+          </div>
+          <span class="text-[10px] font-extrabold text-teal-700 tracking-wider uppercase block mb-1">KNOWLEDGE GRAPH / SEMANTIC WEB</span>
+          <div class="flex justify-between items-start mb-1.5">
+            <h3 class="text-base font-bold text-slate-900 leading-snug">Anime Knowledge Graph & SWRL Inference</h3>
+            <a href="https://github.com/tatsw10/Popularity-of-Spotify-Top-Tracks-by-Genre/tree/main" target="_blank" rel="noopener noreferrer" class="text-teal-600 hover:text-teal-800 border border-teal-200 rounded p-1 ml-1 flex-shrink-0 bg-teal-50">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+            </a>
+          </div>
+          <div class="flex gap-1 mb-2.5 flex-wrap">
+            <span class="bg-indigo-100 text-indigo-900 text-[9px] font-bold px-2 py-0.5 rounded">OWL / RDF</span>
+            <span class="bg-purple-100 text-purple-900 text-[9px] font-bold px-2 py-0.5 rounded">SPARQL</span>
+            <span class="bg-blue-100 text-blue-900 text-[9px] font-bold px-2 py-0.5 rounded">PYTHON (RDFLIB)</span>
+            <span class="bg-amber-100 text-amber-900 text-[9px] font-bold px-2 py-0.5 rounded">DBPEDIA</span>
+          </div>
+          <p class="text-slate-700 text-xs leading-relaxed font-normal">
+           A Semantic Web project featuring custom OWL ontology modeling, SWRL reasoning rules, automated CSV population, and dynamic DBpedia SPARQL data enrichment.
+          </p>
+        </div>
+        <a href="anime-ontology.html" class="mt-4 inline-block border-2 border-teal-600 text-teal-800 bg-teal-50 hover:bg-teal-100 text-xs font-bold py-1.5 px-3 rounded-lg w-fit transition text-center">
+          Read more
+        </a>
+      </div>
+
+      <!-- ================= CARD 4 ================= -->
+      <div class="flex-none w-72 sm:w-80 bg-white/95 rounded-2xl border border-sky-200 p-4 flex flex-col justify-between shadow-md hover:shadow-xl transition-all duration-300 snap-start">
+        <div>
+          <div class="h-36 bg-slate-900 rounded-xl mb-3 overflow-hidden">
+            <img src="data-mining.png" alt="Data Mining & Analytics" class="w-full h-full object-cover">
+          </div>
+          <span class="text-[10px] font-extrabold text-teal-700 tracking-wider uppercase block mb-1">DATA MINING / EDA & OLAP</span>
+          <div class="flex justify-between items-start mb-1.5">
+            <h3 class="text-base font-bold text-slate-900 leading-snug">Data Mining & OLAP Cube Analytics</h3>
+            <a href="https://github.com/tatsw10/Wine-Data/tree/main" target="_blank" rel="noopener noreferrer" class="text-teal-600 hover:text-teal-800 border border-teal-200 rounded p-1 ml-1 flex-shrink-0 bg-teal-50">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+            </a>
+          </div>
+          <div class="flex gap-1 mb-2.5 flex-wrap">
+            <span class="bg-blue-100 text-blue-900 text-[9px] font-bold px-2 py-0.5 rounded">PYTHON</span>
+            <span class="bg-amber-100 text-amber-900 text-[9px] font-bold px-2 py-0.5 rounded">PANDAS</span>
+            <span class="bg-purple-100 text-purple-900 text-[9px] font-bold px-2 py-0.5 rounded">PCA</span>
+            <span class="bg-teal-100 text-teal-900 text-[9px] font-bold px-2 py-0.5 rounded">CUBES / OLAP</span>
+          </div>
+          <p class="text-slate-700 text-xs leading-relaxed font-normal">
+           Comprehensive exploratory data analysis, PCA dimensionality reduction, correlation analytics, and OLAP Data Cube modeling across multi-domain datasets.
+          </p>
+        </div>
+        <a href="data-mining-analytics.html" class="mt-4 inline-block border-2 border-teal-400 text-teal-600 hover:bg-teal-50 text-[10px] font-medium py-1 px-2.5 rounded-md w-fit transition text-center">
+          Read more
+        </a>
+      </div>
+
+      <!-- ================= CARD 5 ================= -->
+      <div class="flex-none w-72 sm:w-80 bg-white/95 rounded-2xl border border-sky-200 p-4 flex flex-col justify-between shadow-md hover:shadow-xl transition-all duration-300 snap-start">
+        <div>
+          <div class="h-36 bg-slate-900 rounded-xl mb-3 overflow-hidden">
+            <img src="images.jpg" alt="Statistical Inference & Financial Risk Analysis" class="w-full h-full object-cover">
+          </div>
+          <span class="text-[10px] font-extrabold text-teal-700 tracking-wider uppercase block mb-1">STATISTICS / QUANTITATIVE FINANCE</span>
+          <div class="flex justify-between items-start mb-1.5">
+            <h3 class="text-base font-bold text-slate-900 leading-snug">Statistical Limits & Financial Hypothesis Testing</h3>
+            <a href="https://github.com/tatsw10/Applied-Statistic-CW2/tree/main" target="_blank" rel="noopener noreferrer" class="text-teal-600 hover:text-teal-800 border border-teal-200 rounded p-1 ml-1 flex-shrink-0 bg-teal-50">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+            </a>
+          </div>
+          <div class="flex gap-1 mb-2.5 flex-wrap">
+            <span class="bg-blue-100 text-blue-900 text-[9px] font-bold px-2 py-0.5 rounded">PYTHON</span>
+            <span class="bg-indigo-100 text-indigo-900 text-[9px] font-bold px-2 py-0.5 rounded">SCIPY</span>
+            <span class="bg-emerald-100 text-emerald-900 text-[9px] font-bold px-2 py-0.5 rounded">YFINANCE</span>
+            <span class="bg-purple-100 text-purple-900 text-[9px] font-bold px-2 py-0.5 rounded">HYPOTHESIS TESTING</span>
+          </div>
+          <p class="text-slate-700 text-xs leading-relaxed font-normal">
+            Empirical verification of the Law of Large Numbers and Central Limit Theorem, alongside hypothesis testing and risk analysis on 5-year financial log-returns.
+          </p>
+        </div>
+        <a href="statistical-inference.html" class="mt-4 inline-block border-2 border-teal-600 text-teal-800 bg-teal-50 hover:bg-teal-100 text-xs font-bold py-1.5 px-3 rounded-lg w-fit transition text-center">
+          Read more
+        </a>
+      </div>
+
+      <!-- ================= CARD 6 ================= -->
+      <div class="flex-none w-72 sm:w-80 bg-white/95 rounded-2xl border border-sky-200 p-4 flex flex-col justify-between shadow-md hover:shadow-xl transition-all duration-300 snap-start">
+        <div>
+          <div class="h-36 bg-slate-900 rounded-xl mb-3 overflow-hidden">
+            <img src="flappy-bird.png" alt="Flappy Bird URP" class="w-full h-full object-cover">
+          </div>
+          <span class="text-[10px] font-extrabold text-teal-700 tracking-wider uppercase block mb-1">UNITY 2D / SHADERS</span>
+          <div class="flex justify-between items-start mb-1.5">
+            <h3 class="text-base font-bold text-slate-900 leading-snug">Flappy Bird URP</h3>
+            <a href="https://github.com/tatsw10/Flappy-Cherry" target="_blank" rel="noopener noreferrer" class="text-teal-600 hover:text-teal-800 border border-teal-200 rounded p-1 ml-1 flex-shrink-0 bg-teal-50">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+            </a>
+          </div>
+          <div class="flex gap-1 mb-2.5 flex-wrap">
+            <span class="bg-teal-100 text-teal-900 text-[9px] font-bold px-2 py-0.5 rounded">UNITY 2D</span>
+            <span class="bg-blue-100 text-blue-900 text-[9px] font-bold px-2 py-0.5 rounded">C#</span>
+            <span class="bg-purple-100 text-purple-900 text-[9px] font-bold px-2 py-0.5 rounded">HLSL</span>
+          </div>
+          <p class="text-slate-700 text-xs leading-relaxed font-normal">
+            A 2D Flappy Bird remake built in Unity featuring a custom URP Sprite-Lit shader pipeline with normal mapping.
+          </p>
+        </div>
+        <a href="Flappy-bird.html" class="mt-4 inline-block border-2 border-teal-600 text-teal-800 bg-teal-50 hover:bg-teal-100 text-xs font-bold py-1.5 px-3 rounded-lg w-fit transition text-center">
+          Read more
+        </a>
+      </div>
+
+      <!-- ================= CARD 7 ================= -->
+      <div class="flex-none w-72 sm:w-80 bg-white/95 rounded-2xl border border-sky-200 p-4 flex flex-col justify-between shadow-md hover:shadow-xl transition-all duration-300 snap-start">
+        <div>
+          <div class="h-36 bg-slate-900 rounded-xl mb-3 overflow-hidden">
+            <img src="opera.jpg" alt="Opera Composers Knowledge Graph" class="w-full h-full object-cover">
+          </div>
+          <span class="text-[10px] font-extrabold text-teal-700 tracking-wider uppercase block mb-1">SEMANTIC WEB / RDF & ONTOLOGY</span>
+          <div class="flex justify-between items-start mb-1.5">
+            <h3 class="text-base font-bold text-slate-900 leading-snug">Opera Composers Triple Store & Reasoning</h3>
+            <a href="https://github.com/tatsw10/Opera-Composers/tree/main" target="_blank" rel="noopener noreferrer" class="text-teal-600 hover:text-teal-800 border border-teal-200 rounded p-1 ml-1 flex-shrink-0 bg-teal-50">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+            </a>
+          </div>
+          <div class="flex gap-1 mb-2.5 flex-wrap">
+            <span class="bg-indigo-100 text-indigo-900 text-[9px] font-bold px-2 py-0.5 rounded">RDF / TURTLE</span>
+            <span class="bg-purple-100 text-purple-900 text-[9px] font-bold px-2 py-0.5 rounded">OWL-RL</span>
+            <span class="bg-blue-100 text-blue-900 text-[9px] font-bold px-2 py-0.5 rounded">PYTHON (RDFLIB)</span>
+            <span class="bg-amber-100 text-amber-900 text-[9px] font-bold px-2 py-0.5 rounded">SPARQL</span>
+          </div>
+          <p class="text-slate-700 text-xs leading-relaxed font-normal">
+            A Semantic Web project featuring custom RDF triple construction, RDFS/OWL subclass reasoning, CSV dataset transformation, and SPARQL queries on opera composers and works.
+          </p>
+        </div>
+        <a href="opera-composers.html" class="mt-4 inline-block border-2 border-teal-600 text-teal-800 bg-teal-50 hover:bg-teal-100 text-xs font-bold py-1.5 px-3 rounded-lg w-fit transition text-center">
+          Read more
+        </a>
+      </div>
+
+      <!-- ================= CARD 8 ================= -->
+      <div class="flex-none w-72 sm:w-80 bg-white/95 rounded-2xl border border-sky-200 p-4 flex flex-col justify-between shadow-md hover:shadow-xl transition-all duration-300 snap-start">
+        <div>
+          <div class="h-36 bg-slate-900 rounded-xl mb-3 overflow-hidden">
+            <img src="maze.jpg" alt="3D Procedural Maze Generator" class="w-full h-full object-cover">
+          </div>
+          <span class="text-[10px] font-extrabold text-teal-700 tracking-wider uppercase block mb-1">GAME DEV / PROCEDURAL GENERATION</span>
+          <div class="flex justify-between items-start mb-1.5">
+            <h3 class="text-base font-bold text-slate-900 leading-snug">3D Procedural Maze & FPS Movement</h3>
+            <a href="https://github.com/tatsw10/3D-Maze" target="_blank" rel="noopener noreferrer" class="text-teal-600 hover:text-teal-800 border border-teal-200 rounded p-1 ml-1 flex-shrink-0 bg-teal-50">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+            </a>
+          </div>
+          <div class="flex gap-1 mb-2.5 flex-wrap">
+            <span class="bg-teal-100 text-teal-900 text-[9px] font-bold px-2 py-0.5 rounded">UNITY 3D</span>
+            <span class="bg-blue-100 text-blue-900 text-[9px] font-bold px-2 py-0.5 rounded">C#</span>
+            <span class="bg-purple-100 text-purple-900 text-[9px] font-bold px-2 py-0.5 rounded">ALGORITHMS</span>
+          </div>
+          <p class="text-slate-700 text-xs leading-relaxed font-normal">
+            A procedural 3D maze generator built in Unity using a randomized depth-first search (DFS) backtracking algorithm, dynamic 3D prefab instantiation, and FPS controller physics.
+          </p>
+        </div>
+        <a href="3d-maze.html" class="mt-4 inline-block border-2 border-teal-600 text-teal-800 bg-teal-50 hover:bg-teal-100 text-xs font-bold py-1.5 px-3 rounded-lg w-fit transition text-center">
+          Read more
+        </a>
+      </div>
+
+      <!-- ================= CARD 9 ================= -->
+      <div class="flex-none w-72 sm:w-80 bg-white/95 rounded-2xl border border-sky-200 p-4 flex flex-col justify-between shadow-md hover:shadow-xl transition-all duration-300 snap-start">
+        <div>
+          <div class="h-36 bg-slate-900 rounded-xl mb-3 overflow-hidden">
+            <img src="mood.jpg" alt="Mood Melody Web App" class="w-full h-full object-cover">
+          </div>
+          <span class="text-[10px] font-extrabold text-teal-700 tracking-wider uppercase block mb-1">FRONT-END / WEB DEVELOPMENT</span>
+          <div class="flex justify-between items-start mb-1.5">
+            <h3 class="text-base font-bold text-slate-900 leading-snug">Mood Melody</h3>
+            <a href="https://github.com/tatsw10/Mood-Melody" target="_blank" rel="noopener noreferrer" class="text-teal-600 hover:text-teal-800 border border-teal-200 rounded p-1 ml-1 flex-shrink-0 bg-teal-50">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+            </a>
+          </div>
+          <div class="flex gap-1 mb-2.5 flex-wrap">
+            <span class="bg-orange-100 text-orange-900 text-[9px] font-bold px-2 py-0.5 rounded">HTML5</span>
+            <span class="bg-blue-100 text-blue-900 text-[9px] font-bold px-2 py-0.5 rounded">CSS3</span>
+            <span class="bg-yellow-100 text-yellow-900 text-[9px] font-bold px-2 py-0.5 rounded">JAVASCRIPT</span>
+            <span class="bg-emerald-100 text-emerald-900 text-[9px] font-bold px-2 py-0.5 rounded">SPOTIFY API</span>
+          </div>
+          <p class="text-slate-700 text-xs leading-relaxed font-normal">
+            A retro-themed web application that curates Spotify music playlists based on emotional states (Happy, Sad, Chill, Energetic, Romantic, Nostalgic) with dynamic CSS styling.
+          </p>
+        </div>
+        <a href="mood-melody.html" class="mt-4 inline-block border-2 border-teal-600 text-teal-800 bg-teal-50 hover:bg-teal-100 text-xs font-bold py-1.5 px-3 rounded-lg w-fit transition text-center">
+          Read more
+        </a>
+      </div>
+
+    </div>
+    
+    <!-- Subtitle tip -->
+    <p class="text-center text-xs font-semibold text-slate-600 mt-3">← Scroll horizontally to explore all projects →</p>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="max-w-2xl mx-auto px-6 py-16 text-center">
+    
+    <!-- Section Title -->
+    <h2 class="text-4xl font-extrabold text-slate-900 mb-8">Contact me</h2>
+    
+    <!-- Contact Card Container -->
+    <div class="bg-white/90 backdrop-blur-md rounded-2xl border border-sky-200 p-6 shadow-md flex flex-col sm:flex-row justify-center items-center gap-6">
+      
+      <!-- Email Item 1 (Hotmail) -->
+      <div class="flex flex-col items-center sm:items-start space-y-1">
+        <span class="bg-emerald-100 text-emerald-900 text-[10px] font-extrabold px-2.5 py-0.5 rounded tracking-wide uppercase">
+          HOTMAIL
+        </span>
+        <a href="mailto:tatiana.sousa5@hotmail.com" class="text-sm font-bold text-slate-800 hover:text-teal-700 transition">
+          tatiana.sousa5@hotmail.com
+        </a>
+      </div>
+
+      <!-- Divider Line -->
+      <div class="hidden sm:block w-px h-10 bg-slate-300"></div>
+
+      <!-- Email Item 2 (Gmail) -->
+      <div class="flex flex-col items-center sm:items-start space-y-1">
+        <span class="bg-amber-100 text-amber-900 text-[10px] font-extrabold px-2.5 py-0.5 rounded tracking-wide uppercase">
+          GMAIL
+        </span>
+        <a href="mailto:tatiana.sousa0511@gmail.com" class="text-sm font-bold text-slate-800 hover:text-teal-700 transition">
+          tatiana.sousa0511@gmail.com
+        </a>
+      </div>
+
+    </div>
+
+    <!-- Social Icons Below Card -->
+    <div class="flex justify-center items-center gap-5 mt-6 text-slate-700">
+      
+      <!-- GitHub Link -->
+      <a href="https://github.com/tatsw10" target="_blank" rel="noopener noreferrer" class="hover:text-teal-700 transition p-2 bg-white/80 rounded-full border border-sky-200 shadow-sm" aria-label="GitHub Profile">
+        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+      </a>
+
+      <!-- LinkedIn Link -->
+      <a href="https://www.linkedin.com/in/tatiana-sousa-37070420a/" target="_blank" rel="noopener noreferrer" class="hover:text-teal-700 transition p-2 bg-white/80 rounded-full border border-sky-200 shadow-sm" aria-label="LinkedIn Profile">
+        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+      </a>
+
+    </div>
+
+    <!-- Footer Tagline -->
+    <p class="text-xs font-semibold text-slate-600 mt-12">
+      Built by Tatiana Sousa
+    </p>
+  </section>
+
+</body>
+</html>

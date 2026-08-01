@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anime Knowledge Graph & SWRL Inference - Project Details</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* Darker, higher-contrast dot background on soft light-blue tint */
+    .bg-dots-blue {
+      background-image: radial-gradient(#94a3b8 1.5px, transparent 1.5px);
+      background-size: 20px 20px;
+    }
+  </style>
+</head>
+<!-- Light Blue Tinted Background with darker dots -->
+<body class="bg-sky-50/80 text-slate-900 bg-dots-blue min-h-screen py-12 px-6">
+
+  <!-- Main Container: High-visibility white card -->
+  <main class="max-w-3xl mx-auto space-y-8 bg-white/90 backdrop-blur-md p-8 sm:p-10 rounded-2xl border border-sky-200/80 shadow-md">
+
+    <!-- 1. Breadcrumbs (Increased text size & contrast) -->
+    <nav class="text-sm text-slate-600 flex items-center gap-1.5 font-medium">
+      <a href="index.html" class="hover:text-teal-700 hover:underline transition">Home</a>
+      <span class="text-slate-400">&rsaquo;</span>
+      <a href="index.html#projects" class="hover:text-teal-700 hover:underline transition">Projects</a>
+      <span class="text-slate-400">&rsaquo;</span>
+      <span class="text-slate-900 font-semibold">Anime Ontology</span>
+    </nav>
+
+    <!-- 2. Header Section (Bolder & Larger) -->
+    <header class="space-y-2">
+      <span class="text-xs font-extrabold text-teal-700 tracking-wider uppercase">KNOWLEDGE GRAPH / SEMANTIC WEB ENGINEERING</span>
+      <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-900">Anime Knowledge Graph & SWRL Inference Engine</h1>
+      <p class="text-slate-700 text-base font-medium">OWL 2 Web Ontology Language, SWRL logical rules, RDFLib graph generation, and DBpedia SPARQL integration</p>
+    </header>
+
+    <!-- 3. View Code Button (Easier to see & click) -->
+    <div>
+      <a href="https://github.com/tatsw10/Anime-Ontology" target="_blank" rel="noopener noreferrer" 
+         class="inline-flex items-center gap-2 border-2 border-teal-600 text-teal-800 bg-teal-50 hover:bg-teal-100 font-bold text-sm px-4 py-2 rounded-lg shadow-sm transition">
+        View code
+        <svg class="w-4 h-3.5 text-teal-800" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+      </a>
+    </div>
+
+    <!-- 4. Highlight Callout Box (Stronger contrast & padding) -->
+    <div class="bg-sky-100/90 border-2 border-sky-300 rounded-xl p-5 text-sm sm:text-base text-slate-800 font-medium leading-relaxed shadow-sm">
+      Architected a domain ontology for anime and manga media using OWL 2 and Protégé. Integrated SWRL logical rules for automated reasoning, built Python scripts with RDFLib for CSV data ingestion, and enriched the Knowledge Graph via live DBpedia SPARQL endpoint queries.
+    </div>
+
+    <!-- 5. Project Narrative (Larger text & dark body color) -->
+    <section class="space-y-4 text-base text-slate-800 leading-relaxed font-normal">
+      <p>
+        This project models the relationships between creative works, studios, authors, characters, and genres using Semantic Web standards. Equivalence mapping to FOAF (<code class="bg-slate-200 text-slate-900 px-1.5 py-0.5 rounded font-mono text-xs font-semibold">foaf:Person</code>) and Schema.org (<code class="bg-slate-200 text-slate-900 px-1.5 py-0.5 rounded font-mono text-xs font-semibold">schema:CreativeWork</code>) ensures interoperability with Linked Open Data ecosystems.
+      </p>
+      <p>
+        Using SWRL (Semantic Web Rule Language), the system automatically infers high-level metadata classes (e.g., classifying a production studio as a <code class="bg-slate-200 text-slate-900 px-1.5 py-0.5 rounded font-mono text-xs font-semibold">PrestigiousStudio</code> if it produces an anime with a rating score <span class="font-semibold text-slate-900">≥ 8.0</span>). Python scripts automate RDF triple generation from local CSV files and live DBpedia endpoints.
+      </p>
+    </section>
+
+    <!-- 6. Tech Stack & Features (High Visibility Headers & Bullets) -->
+    <section class="pt-4 space-y-5 border-t border-slate-200">
+      <h2 class="text-xl font-bold text-slate-900">Tech stack</h2>
+      
+      <div class="space-y-5 text-sm sm:text-base text-slate-800">
+        <!-- Ontology Design -->
+        <div>
+          <h3 class="font-bold text-slate-900 text-base mb-1.5">Ontology Architecture & Logical Reasoning</h3>
+          <ul class="list-disc list-inside space-y-1.5 text-slate-700">
+            <li><strong class="text-slate-900">OWL 2 / RDF-XML:</strong> Defined object/data properties, domain/range constraints, and logical class intersections (<code class="bg-slate-200 text-slate-900 px-1.5 py-0.5 rounded font-mono text-xs font-semibold">FemaleLedAnime</code>, <code class="bg-slate-200 text-slate-900 px-1.5 py-0.5 rounded font-mono text-xs font-semibold">HighlyRatedAnime</code>)</li>
+            <li><strong class="text-slate-900">SWRL Reasoning:</strong> Created rules for automated class membership inference (<code class="bg-slate-200 text-slate-900 px-1.5 py-0.5 rounded font-mono text-xs font-semibold">HighlyRatedAnime(?a) ∧ producedBy(?a, ?s) → PrestigiousStudio(?s)</code>)</li>
+            <li><strong class="text-slate-900">Vocabulary Mapping:</strong> Linked entity classes to standardized vocabularies (<code class="bg-slate-200 text-slate-900 px-1.5 py-0.5 rounded font-mono text-xs font-semibold">foaf:Person</code>, <code class="bg-slate-200 text-slate-900 px-1.5 py-0.5 rounded font-mono text-xs font-semibold">dbo:Anime</code>)</li>
+          </ul>
+        </div>
+
+        <!-- Graph Generation & SPARQL -->
+        <div>
+          <h3 class="font-bold text-slate-900 text-base mb-1.5">Knowledge Graph Pipelines & Linked Data</h3>
+          <ul class="list-disc list-inside space-y-1.5 text-slate-700">
+            <li><strong class="text-slate-900">RDFLib (Python):</strong> Programmatically parsed CSV datasets into structured RDF triples serialized as OWL files</li>
+            <li><strong class="text-slate-900">SPARQLWrapper & DBpedia:</strong> Queried public DBpedia endpoints to extract studio, genre, and production properties for live graph enrichment</li>
+            <li><strong class="text-slate-900">SPARQL Analytics:</strong> Executed analytical queries for studio production counts, female-led protagonist filtering, and genre classifications</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Screenshot Container -->
+    <section class="pt-4">
+      <div class="rounded-xl overflow-hidden border-2 border-slate-300 shadow-md bg-slate-900">
+        <img src="graph.png" alt="Ontology Class Diagram & SPARQL Results" class="w-full h-auto object-cover">
+      </div>
+    </section>
+
+  </main>
+
+</body>
+</html>

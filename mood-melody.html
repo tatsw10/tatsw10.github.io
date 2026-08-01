@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mood Melody - Project Details</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* Darker, higher-contrast dot background on soft light-blue tint */
+    .bg-dots-blue {
+      background-image: radial-gradient(#94a3b8 1.5px, transparent 1.5px);
+      background-size: 20px 20px;
+    }
+  </style>
+</head>
+<!-- Light Blue Tinted Background with darker dots -->
+<body class="bg-sky-50/80 text-slate-900 bg-dots-blue min-h-screen py-12 px-6">
+
+  <!-- Main Container: High-visibility white card -->
+  <main class="max-w-3xl mx-auto space-y-8 bg-white/90 backdrop-blur-md p-8 sm:p-10 rounded-2xl border border-sky-200/80 shadow-md">
+
+    <!-- 1. Breadcrumbs (Increased text size & contrast) -->
+    <nav class="text-sm text-slate-600 flex items-center gap-1.5 font-medium">
+      <a href="index.html" class="hover:text-teal-700 hover:underline transition">Home</a>
+      <span class="text-slate-400">&rsaquo;</span>
+      <a href="index.html#projects" class="hover:text-teal-700 hover:underline transition">Projects</a>
+      <span class="text-slate-400">&rsaquo;</span>
+      <span class="text-slate-900 font-semibold">Mood Melody</span>
+    </nav>
+
+    <!-- 2. Header Section (Bolder & Larger) -->
+    <header class="space-y-2">
+      <span class="text-xs font-extrabold text-teal-700 tracking-wider uppercase">FRONT-END DEVELOPMENT / INTERACTIVE UI</span>
+      <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-900">Mood Melody: Retro Music Curator</h1>
+      <p class="text-slate-700 text-base font-medium">Mood-driven Spotify playlist web application featuring arcade typography and dynamic themes</p>
+    </header>
+
+    <!-- 3. View Code Button (Easier to see & click) -->
+    <div>
+      <a href="https://github.com/tatsw10/Mood-Melody" target="_blank" rel="noopener noreferrer" 
+         class="inline-flex items-center gap-2 border-2 border-teal-600 text-teal-800 bg-teal-50 hover:bg-teal-100 font-bold text-sm px-4 py-2 rounded-lg shadow-sm transition">
+        View code
+        <svg class="w-4 h-3.5 text-teal-800" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+      </a>
+    </div>
+
+    <!-- 4. Highlight Callout Box (Stronger contrast & padding) -->
+    <div class="bg-sky-100/90 border-2 border-sky-300 rounded-xl p-5 text-sm sm:text-base text-slate-800 font-medium leading-relaxed shadow-sm">
+      Designed and built a multi-page interactive web application that dynamically alters visual palettes, retro pixel typography, and embedded Spotify media players according to user-selected emotional moods.
+    </div>
+
+    <!-- 5. Project Narrative (Larger text & dark body color) -->
+    <section class="space-y-4 text-base text-slate-800 leading-relaxed font-normal">
+      <p>
+        <strong class="text-slate-900">Mood Melody</strong> is a retro-inspired music discovery web app crafted around emotional user experiences. Users can choose between six distinct emotional moods—<em class="font-semibold text-slate-900">Happy, Sad, Chill, Energetic, Romantic, and Nostalgic</em>—to load tailored Spotify music streams.
+      </p>
+      <p>
+        The front-end design leverages custom CSS class-state bindings (<code class="bg-slate-200 text-slate-900 px-1.5 py-0.5 rounded font-mono text-xs font-semibold">body.happy</code>, <code class="bg-slate-200 text-slate-900 px-1.5 py-0.5 rounded font-mono text-xs font-semibold">body.sad</code>, <code class="bg-slate-200 text-slate-900 px-1.5 py-0.5 rounded font-mono text-xs font-semibold">body.energetic</code>, etc.) to instantaneously transform the entire page's color scheme, header artwork, waves, and button highlights as users navigate between moods.
+      </p>
+    </section>
+
+    <!-- 6. Tech Stack & Features (High Visibility Headers & Bullets) -->
+    <section class="pt-4 space-y-5 border-t border-slate-200">
+      <h2 class="text-xl font-bold text-slate-900">Tech stack</h2>
+      
+      <div class="space-y-5 text-sm sm:text-base text-slate-800">
+        <!-- UI & Styling -->
+        <div>
+          <h3 class="font-bold text-slate-900 text-base mb-1.5">Front-End Design & Styling</h3>
+          <ul class="list-disc list-inside space-y-1.5 text-slate-700">
+            <li><strong class="text-slate-900">Semantic HTML5 Structure:</strong> Built modular pages for seamless cross-linking and navigation</li>
+            <li><strong class="text-slate-900">Dynamic CSS3 Themes:</strong> Implemented body state styling for customized background colors, responsive positioning, and retro-themed button palettes</li>
+            <li><strong class="text-slate-900">Custom Typography:</strong> Integrated web fonts including Arcade Classic and Press Start 2P for a nostalgic 8-bit aesthetic</li>
+          </ul>
+        </div>
+
+        <!-- Integrations & JavaScript -->
+        <div>
+          <h3 class="font-bold text-slate-900 text-base mb-1.5">Integrations & Functionality</h3>
+          <ul class="list-disc list-inside space-y-1.5 text-slate-700">
+            <li><strong class="text-slate-900">Spotify Embed iFrames:</strong> Embedded responsive Spotify web players allowing real-time track preview and playback</li>
+            <li><strong class="text-slate-900">JavaScript Window Actions:</strong> Programmed <code class="bg-slate-200 text-slate-900 px-1.5 py-0.5 rounded font-mono text-xs font-semibold">playPlaylist()</code> handlers for direct external navigation to official Spotify playlists</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Image Container -->
+    <section class="pt-4">
+      <div class="rounded-xl overflow-hidden border-2 border-slate-300 shadow-md bg-slate-900">
+        <img src="mood.jpg" alt="Mood Melody Web Interface" class="w-full h-auto object-cover">
+      </div>
+    </section>
+
+  </main>
+
+</body>
+</html>

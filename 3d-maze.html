@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>3D Procedural Maze & FPS Movement - Project Details</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* Darker, higher-contrast dot background on soft light-blue tint */
+    .bg-dots-blue {
+      background-image: radial-gradient(#94a3b8 1.5px, transparent 1.5px);
+      background-size: 20px 20px;
+    }
+  </style>
+</head>
+<!-- Light Blue Tinted Background with darker dots -->
+<body class="bg-sky-50/80 text-slate-900 bg-dots-blue min-h-screen py-12 px-6">
+
+  <!-- Main Container: High-visibility white card -->
+  <main class="max-w-3xl mx-auto space-y-8 bg-white/90 backdrop-blur-md p-8 sm:p-10 rounded-2xl border border-sky-200/80 shadow-md">
+
+    <!-- 1. Breadcrumbs (Increased text size & contrast) -->
+    <nav class="text-sm text-slate-600 flex items-center gap-1.5 font-medium">
+      <a href="index.html" class="hover:text-teal-700 hover:underline transition">Home</a>
+      <span class="text-slate-400">&rsaquo;</span>
+      <a href="index.html#projects" class="hover:text-teal-700 hover:underline transition">Projects</a>
+      <span class="text-slate-400">&rsaquo;</span>
+      <span class="text-slate-900 font-semibold">3D Maze Generator</span>
+    </nav>
+
+    <!-- 2. Header Section (Bolder & Larger) -->
+    <header class="space-y-2">
+      <span class="text-xs font-extrabold text-teal-700 tracking-wider uppercase">GAME DEVELOPMENT / PROCEDURAL GENERATION</span>
+      <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-900">3D Procedural Maze Generator & First-Person Exploration</h1>
+      <p class="text-slate-700 text-base font-medium">C# algorithmic maze generation (DFS Backtracking), dynamic 3D mesh rendering, and CharacterController movement</p>
+    </header>
+
+    <!-- 3. View Code Button (Easier to see & click) -->
+    <div>
+      <a href="https://github.com/tatsw10/3D-Maze" target="_blank" rel="noopener noreferrer" 
+         class="inline-flex items-center gap-2 border-2 border-teal-600 text-teal-800 bg-teal-50 hover:bg-teal-100 font-bold text-sm px-4 py-2 rounded-lg shadow-sm transition">
+        View code
+        <svg class="w-4 h-3.5 text-teal-800" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+      </a>
+    </div>
+
+    <!-- 4. Highlight Callout Box (Stronger contrast & padding) -->
+    <div class="bg-sky-100/90 border-2 border-sky-300 rounded-xl p-5 text-sm sm:text-base text-slate-800 font-medium leading-relaxed shadow-sm">
+      Developed a fully customizable 3D procedural maze generator in Unity. Implemented a Depth-First Search (DFS) recursive backtracking algorithm to carve paths through dynamic cell grids, paired with real-time 3D wall instantiation and a custom First-Person Player Controller.
+    </div>
+
+    <!-- 5. Project Narrative (Larger text & dark body color) -->
+    <section class="space-y-4 text-base text-slate-800 leading-relaxed font-normal">
+      <p>
+        This project explores runtime level generation and algorithm-driven game design. Instead of hand-building level layouts, the system generates perfect mazes of configurable dimensions (<span class="font-semibold text-slate-900">N × M</span>, ranging from <span class="font-semibold text-slate-900">5 × 5</span> up to <span class="font-semibold text-slate-900">500 × 500</span>) where every point is reachable without unnavigable loops or trapped areas.
+      </p>
+      <p>
+        The generation architecture separates pure data structures (<code class="bg-slate-200 text-slate-900 px-1.5 py-0.5 rounded font-mono text-xs font-semibold">MazeCell</code> algorithm grid) from visual rendering (<code class="bg-slate-200 text-slate-900 px-1.5 py-0.5 rounded font-mono text-xs font-semibold">MazeRender</code> & <code class="bg-slate-200 text-slate-900 px-1.5 py-0.5 rounded font-mono text-xs font-semibold">MazeCellObject</code>). Once generated, players can seamlessly explore the dynamic environment in real-time with an FPS camera setup featuring mouse-look clamping, ground-check gravity mechanics, and smooth directional physics.
+      </p>
+    </section>
+
+    <!-- 6. Tech Stack & Features (High Visibility Headers & Bullets) -->
+    <section class="pt-4 space-y-5 border-t border-slate-200">
+      <h2 class="text-xl font-bold text-slate-900">Tech stack</h2>
+      
+      <div class="space-y-5 text-sm sm:text-base text-slate-800">
+        <!-- Algorithmic Path Carving -->
+        <div>
+          <h3 class="font-bold text-slate-900 text-base mb-1.5">Procedural Generation & Algorithms</h3>
+          <ul class="list-disc list-inside space-y-1.5 text-slate-700">
+            <li><strong class="text-slate-900">Randomized Depth-First Search (DFS):</strong> Implemented recursive path carving with stack-based backtracking to evaluate valid unvisited neighbor cells</li>
+            <li><strong class="text-slate-900">Wall Removal Logic (<code class="bg-slate-200 text-slate-900 px-1.5 py-0.5 rounded font-mono text-xs font-semibold">BreakWalls</code>):</strong> Dynamically toggles shared top/left boundary states across 2D cell matrices to prevent duplicate wall rendering</li>
+            <li><strong class="text-slate-900">Flexible Constraints:</strong> Configurable grid dimensions (5 ≤ w, h ≤ 500) with out-of-bounds safety fallbacks</li>
+          </ul>
+        </div>
+
+        <!-- Rendering & Player Mechanics -->
+        <div>
+          <h3 class="font-bold text-slate-900 text-base mb-1.5">3D Rendering & Player Controller</h3>
+          <ul class="list-disc list-inside space-y-1.5 text-slate-700">
+            <li><strong class="text-slate-900">Modular Cell Instantiation:</strong> Instantiates 3D cell prefabs dynamically with cell-size offsets (<code class="bg-slate-200 text-slate-900 px-1.5 py-0.5 rounded font-mono text-xs font-semibold">CellSize</code> scale factors)</li>
+            <li><strong class="text-slate-900">FPS Character Controller:</strong> Implemented <code class="bg-slate-200 text-slate-900 px-1.5 py-0.5 rounded font-mono text-xs font-semibold">CharacterController</code> physics movement, vertical look clamping (±45°), cursor locking, and custom gravity acceleration</li>
+          </ul>
+        </div>
+
+        <!-- Engine & Language -->
+        <div>
+          <h3 class="font-bold text-slate-900 text-base mb-1.5">Engine & Language</h3>
+          <ul class="list-disc list-inside space-y-1.5 text-slate-700">
+            <li><strong class="text-slate-900">Engine:</strong> Unity 3D</li>
+            <li><strong class="text-slate-900">Language:</strong> C#</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Screenshot Container -->
+    <section class="pt-4">
+      <div class="rounded-xl overflow-hidden border-2 border-slate-300 shadow-md bg-slate-900">
+        <img src="maze.jpg" alt="3D Maze Gameplay View" class="w-full h-auto object-cover">
+      </div>
+    </section>
+
+  </main>
+
+</body>
+</html>

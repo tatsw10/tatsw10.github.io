@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Opera Composers Triple Store & Reasoning - Project Details</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* Darker, higher-contrast dot background on soft light-blue tint */
+    .bg-dots-blue {
+      background-image: radial-gradient(#94a3b8 1.5px, transparent 1.5px);
+      background-size: 20px 20px;
+    }
+  </style>
+</head>
+<!-- Light Blue Tinted Background with darker dots -->
+<body class="bg-sky-50/80 text-slate-900 bg-dots-blue min-h-screen py-12 px-6">
+
+  <!-- Main Container: High-visibility white card -->
+  <main class="max-w-3xl mx-auto space-y-8 bg-white/90 backdrop-blur-md p-8 sm:p-10 rounded-2xl border border-sky-200/80 shadow-md">
+
+    <!-- 1. Breadcrumbs (Increased text size & contrast) -->
+    <nav class="text-sm text-slate-600 flex items-center gap-1.5 font-medium">
+      <a href="index.html" class="hover:text-teal-700 hover:underline transition">Home</a>
+      <span class="text-slate-400">&rsaquo;</span>
+      <a href="index.html#projects" class="hover:text-teal-700 hover:underline transition">Projects</a>
+      <span class="text-slate-400">&rsaquo;</span>
+      <span class="text-slate-900 font-semibold">Opera Composers RDF</span>
+    </nav>
+
+    <!-- 2. Header Section (Bolder & Larger) -->
+    <header class="space-y-2">
+      <span class="text-xs font-extrabold text-teal-700 tracking-wider uppercase">SEMANTIC WEB / RDF TRIPLE STORE & ONTOLOGY REASONING</span>
+      <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-900">Opera Composers Knowledge Graph</h1>
+      <p class="text-slate-700 text-base font-medium">RDF triple generation, standardized vocabularies (FOAF, VCARD, RDFS), OWL-RL reasoning, and Turtle serialization</p>
+    </header>
+
+    <!-- 3. View Code Button (Easier to see & click) -->
+    <div>
+      <a href="https://github.com/tatsw10/Opera-Composers" target="_blank" rel="noopener noreferrer" 
+         class="inline-flex items-center gap-2 border-2 border-teal-600 text-teal-800 bg-teal-50 hover:bg-teal-100 font-bold text-sm px-4 py-2 rounded-lg shadow-sm transition">
+        View code
+        <svg class="w-4 h-3.5 text-teal-800" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+      </a>
+    </div>
+
+    <!-- 4. Highlight Callout Box (Stronger contrast & padding) -->
+    <div class="bg-sky-100/90 border-2 border-sky-300 rounded-xl p-5 text-sm sm:text-base text-slate-800 font-medium leading-relaxed shadow-sm">
+      Developed a Semantic Web knowledge store mapping opera composers, their works, nationalities, and performance languages. Built dynamic RDF transformation pipelines in Python using RDFLib, serialized schemas in Turtle (.ttl), and executed RDFS reasoning using OWL-RL to infer class hierarchies.
+    </div>
+
+    <!-- 5. Project Narrative (Larger text & dark body color) -->
+    <section class="space-y-4 text-base text-slate-800 leading-relaxed font-normal">
+      <p>
+        Built as part of a Semantic Web Fundamentals module, this project focuses on taking unstructured or semi-structured data (CSV records of international opera composers and compositions) and modeling it into a standardized RDF triple graph using standardized ontologies like <code class="bg-slate-200 text-slate-900 px-1.5 py-0.5 rounded font-mono text-xs font-semibold">foaf:Person</code> and <code class="bg-slate-200 text-slate-900 px-1.5 py-0.5 rounded font-mono text-xs font-semibold">rdfs:label</code>.
+      </p>
+      <p>
+        The project incorporates formal ontology engineering principles, setting class hierarchies (<code class="bg-slate-200 text-slate-900 px-1.5 py-0.5 rounded font-mono text-xs font-semibold">OperaComposer ⊑ Composer ⊑ Artist</code>) and evaluating inference closures with RDFS reasoners (<code class="bg-slate-200 text-slate-900 px-1.5 py-0.5 rounded font-mono text-xs font-semibold">owlrl</code>) to perform logical <code class="bg-slate-200 text-slate-900 px-1.5 py-0.5 rounded font-mono text-xs font-semibold">ASK</code> and <code class="bg-slate-200 text-slate-900 px-1.5 py-0.5 rounded font-mono text-xs font-semibold">SELECT</code> SPARQL queries.
+      </p>
+    </section>
+
+    <!-- 6. Tech Stack & Features (High Visibility Headers & Bullets) -->
+    <section class="pt-4 space-y-5 border-t border-slate-200">
+      <h2 class="text-xl font-bold text-slate-900">Tech stack</h2>
+      
+      <div class="space-y-5 text-sm sm:text-base text-slate-800">
+        <!-- RDF Graph Transformation -->
+        <div>
+          <h3 class="font-bold text-slate-900 text-base mb-1.5">RDF Graph Construction & Serialization</h3>
+          <ul class="list-disc list-inside space-y-1.5 text-slate-700">
+            <li><strong class="text-slate-900">RDFLib Transformation:</strong> Parsed CSV data to generate URIs and typed literals for composers, nationalities, and languages</li>
+            <li><strong class="text-slate-900">Vocabulary Reuse:</strong> Mapped entities onto <code class="bg-slate-200 text-slate-900 px-1.5 py-0.5 rounded font-mono text-xs font-semibold">FOAF</code>, <code class="bg-slate-200 text-slate-900 px-1.5 py-0.5 rounded font-mono text-xs font-semibold">VCARD</code>, <code class="bg-slate-200 text-slate-900 px-1.5 py-0.5 rounded font-mono text-xs font-semibold">RDFS</code>, and custom namespaces (<code class="bg-slate-200 text-slate-900 px-1.5 py-0.5 rounded font-mono text-xs font-semibold">co:</code>, <code class="bg-slate-200 text-slate-900 px-1.5 py-0.5 rounded font-mono text-xs font-semibold">op:</code>)</li>
+            <li><strong class="text-slate-900">Syntax Exports:</strong> Serialized knowledge graphs into N3 and Turtle (<code class="bg-slate-200 text-slate-900 px-1.5 py-0.5 rounded font-mono text-xs font-semibold">.ttl</code>) formats</li>
+          </ul>
+        </div>
+
+        <!-- Ontological Reasoning -->
+        <div>
+          <h3 class="font-bold text-slate-900 text-base mb-1.5">RDFS/OWL Reasoning & Querying</h3>
+          <ul class="list-disc list-inside space-y-1.5 text-slate-700">
+            <li><strong class="text-slate-900">Inference Closure (OWL-RL):</strong> Applied <code class="bg-slate-200 text-slate-900 px-1.5 py-0.5 rounded font-mono text-xs font-semibold">owlrl.RDFSClosure</code> to automatically compute sub-class inferences (<code class="bg-slate-200 text-slate-900 px-1.5 py-0.5 rounded font-mono text-xs font-semibold">OperaComposer ➔ Artist</code>)</li>
+            <li><strong class="text-slate-900">SPARQL Queries:</strong> Wrote pattern matching and Boolean <code class="bg-slate-200 text-slate-900 px-1.5 py-0.5 rounded font-mono text-xs font-semibold">ASK</code> queries to verify entity properties and subclass entailment</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Screenshot Container -->
+    <section class="pt-4">
+      <div class="rounded-xl overflow-hidden border-2 border-slate-300 shadow-md bg-slate-900">
+        <img src="opera.jpg" alt="Turtle RDF Graph Representation" class="w-full h-auto object-cover">
+      </div>
+    </section>
+
+  </main>
+
+</body>
+</html>
